@@ -1,17 +1,22 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: 준석의 지식 베이스
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  locale: ko-KR
+  baseUrl: 5bus123.github.io/knowledge-site
   ignorePatterns:
     - private
     - templates
     - .obsidian
+    - raw
+    - inbox
+    - log.md
+    - .wiki-schema.md
+    - .wiki-cache.json
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
